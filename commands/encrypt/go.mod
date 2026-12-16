@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/PuerkitoBio/goquery v1.14.0
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 )
 
 require (
